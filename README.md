@@ -1,9 +1,3 @@
-# Ramiro Rebolledo Cormack
-
-Associate Professor in the Departamento de Agroindustrias, Facultad de Ingeniería Agrícola, [Universidad de Concepción](https://www.udec.cl/), Chillán Campus, Chile.
-
-[Website](https://ramrebol.github.io/) · [ORCID](https://orcid.org/0000-0002-3136-9025) · [Google Scholar](https://scholar.google.cl/citations?user=s7hQKgUAAAAJ)
-
 ## Code
 
 - [rate_errors](https://github.com/ramrebol/rate_errors): computation of convergence rates from error tables, with LaTeX output (Python).
